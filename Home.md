@@ -14,3 +14,5 @@ Welcome to the Python_notes wiki!
     print("-" * 40)
     for kw in keywords:
         print(kw, ":", keywords[kw])`
+
+* **else** in the end of a loop, it's astonishing !
